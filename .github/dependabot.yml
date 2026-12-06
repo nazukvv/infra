@@ -1,0 +1,23 @@
+version: 2
+
+updates:
+  # GitHub Actions — версии закреплены по SHA, Dependabot обновляет и SHA, и комментарий
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+      day: monday
+    groups:
+      actions:
+        patterns: ["*"]
+    commit-message:
+      prefix: "ci(deps)"
+
+  # Провайдеры Terraform
+  - package-ecosystem: terraform
+    directory: "/terraform"
+    schedule:
+      interval: weekly
+      day: monday
+    commit-message:
+      prefix: "infra(deps)"
