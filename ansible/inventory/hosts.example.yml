@@ -1,0 +1,9 @@
+# Copy to hosts.yml and set the laptop's LAN IP.
+# The IP is private (LAN only), so committing hosts.yml is fine too.
+all:
+  children:
+    homelab:
+      hosts:
+        laptop:
+          ansible_host: 192.168.1.50   # reserved IP from the router's DHCP
+          ansible_user: nazar          # your SSH user on the server
