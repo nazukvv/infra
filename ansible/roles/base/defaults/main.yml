@@ -1,0 +1,11 @@
+base_packages:
+  - curl
+  - git
+  - htop
+  - vim
+  - unattended-upgrades
+  - smartmontools
+  - lm-sensors
+
+# Laptop-as-server: keep running with the lid closed and never suspend
+base_laptop_server: true
